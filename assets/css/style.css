@@ -1,0 +1,765 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+/* PEMROGRAMAN WEB - CSS Custom Properties: variabel tema. */
+:root {
+    --g: #245b49;
+    --gold: #c18b45;
+    --cream: #f6f6ef;
+    --ink: #26362e;
+    --muted: #738078;
+    --line: #e2e9e2;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    font: 15px 'DM Sans', Arial;
+    line-height: 1.6;
+}
+
+a {
+    color: var(--g);
+    text-decoration: none;
+}
+
+.wrap {
+    width: min(1120px, 92%);
+    margin: auto;
+}
+
+header {
+    border-bottom: 1px solid var(--line);
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 5;
+}
+
+.nav {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--g);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    color: #44564b;
+}
+
+nav span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+#toggle {
+    display: none;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--g);
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 11px 18px;
+    font: 600 14px 'DM Sans';
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #173e31;
+    color: white;
+}
+
+.small {
+    padding: 8px 13px;
+}
+
+.pale {
+    background: #edf3ed;
+    color: var(--g);
+}
+
+.hero {
+    background: linear-gradient(90deg, #173e31e8, #173e3166),
+    url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=80') center/cover;
+    color: white;
+    padding: 95px 0;
+    min-height: 440px;
+}
+
+.hero .wrap {
+    padding: 20px 0;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    font-weight: 700;
+    margin: 0 0 9px;
+}
+
+.hero h1 {
+    font: 700 clamp(38px, 5vw, 60px)/1.15 'Playfair Display';
+    max-width: 650px;
+    margin: 0;
+}
+
+.hero em {
+    color: #e7c58e;
+}
+
+.hero p {
+    max-width: 570px;
+}
+
+.search,
+.filters {
+    display: flex;
+    gap: 9px;
+    margin: 25px 0;
+    max-width: 650px;
+}
+
+.search input {
+    flex: 1;
+}
+
+.search input,
+.filters input,
+.filters select,
+.form input,
+.form select,
+.form textarea {
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font: 14px 'DM Sans';
+    min-width: 0;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 23px;
+}
+
+.heading h2,
+h2 {
+    font: 700 32px 'Playfair Display';
+    margin: 0;
+}
+
+.cats {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 13px;
+}
+
+.cat {
+    padding: 20px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+}
+
+.cat small,
+.muted {
+    color: var(--muted);
+}
+
+.soft {
+    background: var(--cream);
+}
+
+/* Kartu umum */
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    overflow: hidden;
+    background: white;
+}
+
+.card img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    background: #e8eee8;
+}
+
+.pad {
+    padding: 16px;
+}
+
+.pad h3 {
+    font: 700 20px 'Playfair Display';
+    margin: 8px 0;
+}
+
+.pad p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.tag {
+    font-size: 11px;
+    background: #edf4ee;
+    color: var(--g);
+    border-radius: 20px;
+    padding: 5px 9px;
+}
+
+/* ===================================
+   KARTU KHUSUS HALAMAN DAFTAR WISATA
+   =================================== */
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+.cards.wisata-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+/* Ukuran seluruh kartu */
+
+.wisata-cards > .card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 205px 247px;
+    min-width: 0;
+    height: 454px;
+    overflow: hidden;
+}
+
+/* Gambar wisata */
+
+.wisata-cards .wisata-foto {
+    display: block;
+    width: 100%;
+    height: 205px;
+    overflow: hidden;
+}
+
+.wisata-cards .wisata-foto img {
+    display: block;
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    margin: 0;
+}
+
+/* Isi kartu wisata */
+
+.wisata-cards .card .wisata-isi {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 28px 48px 60px 20px 35px;
+    gap: 6px;
+    padding: 16px;
+    min-width: 0;
+    align-items: start;
+}
+
+/* Kategori wisata */
+
+.wisata-cards .wisata-isi .wisata-kategori {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    align-self: start;
+    margin: 0;
+    line-height: 18px;
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Nama wisata */
+
+.wisata-cards .wisata-isi .wisata-nama {
+    grid-column: 1;
+    grid-row: 2;
+    font: 700 20px/24px 'Playfair Display';
+    color: var(--ink);
+    height: 48px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+/* Alamat wisata */
+
+.wisata-cards .wisata-isi .wisata-alamat {
+    grid-column: 1;
+    grid-row: 3;
+    height: 60px;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--muted);
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+
+/* Rating wisata */
+
+.wisata-cards .wisata-isi .wisata-rating {
+    grid-column: 1;
+    grid-row: 4;
+    height: 20px;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Tombol Lihat Detail */
+
+.wisata-cards .wisata-isi .wisata-detail {
+    grid-column: 1;
+    grid-row: 5;
+    justify-self: start;
+    align-self: start;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 35px;
+    margin: 0;
+    padding: 8px 13px;
+    white-space: nowrap;
+}
+
+/* Informasi Linear Search */
+
+.wisata-algoritma {
+    margin-top: 30px;
+    padding: 12px 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.wisata-algoritma summary {
+    cursor: pointer;
+    color: var(--g);
+    font-weight: 600;
+}
+
+.wisata-algoritma p {
+    margin: 5px 0;
+}
+
+/* Filter pencarian */
+
+.filters {
+    max-width: none;
+}
+
+.filters input {
+    flex: 1;
+}
+
+.filters select {
+    min-width: 180px;
+}
+
+/* Halaman detail */
+
+.detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    margin-top: 25px;
+}
+
+.detail > img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.detail h1 {
+    font: 700 40px 'Playfair Display';
+    margin: 12px 0;
+}
+
+.review {
+    margin-top: 55px;
+    max-width: 800px;
+}
+
+/* Form */
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+    border: 1px solid var(--line);
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.form textarea {
+    min-height: 100px;
+}
+
+.auth {
+    background: var(--cream);
+    padding: 55px 15px;
+    min-height: 65vh;
+}
+
+.auth .form {
+    max-width: 440px;
+    margin: auto;
+}
+
+.form h1 {
+    font: 700 30px 'Playfair Display';
+    margin: 0;
+}
+
+.error {
+    color: #a33;
+}
+
+.ok {
+    color: #27613c;
+}
+
+.review-item {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.review-item small {
+    color: var(--muted);
+}
+
+/* Dashboard admin */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stats div {
+    padding: 22px;
+    background: var(--cream);
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+}
+
+.stats b {
+    font-size: 30px;
+    color: var(--g);
+}
+
+.admin-links {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.admin-links a,
+.rowline {
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+
+.table {
+    overflow: auto;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 13px;
+}
+
+td,
+th {
+    text-align: left;
+    padding: 13px;
+    border-bottom: 1px solid var(--line);
+}
+
+th {
+    background: var(--cream);
+}
+
+.narrow {
+    max-width: 750px;
+}
+
+.empty {
+    padding: 30px;
+    border: 1px dashed var(--line);
+    text-align: center;
+}
+
+/* Footer */
+
+footer {
+    background: #1c4032;
+    color: #dce7df;
+    padding: 30px 0;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.foot p,
+footer small {
+    color: #c2d0c7;
+    font-size: 13px;
+}
+
+/* Responsive tablet */
+
+/* PEMROGRAMAN WEB - Responsive Design: menyesuaikan layout dengan lebar layar. */
+@media (max-width: 800px) {
+
+    .cats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+    .cards.wisata-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .detail {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive mobile */
+
+/* PEMROGRAMAN WEB - Responsive Design: menyesuaikan layout dengan lebar layar. */
+@media (max-width: 600px) {
+
+    #toggle {
+        display: block;
+        border: 0;
+        background: none;
+        font-size: 24px;
+        color: var(--g);
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 18px 4%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .search,
+    .filters {
+        flex-direction: column;
+    }
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+/* PEMROGRAMAN WEB - CSS: pengaturan layout komponen. */
+    .cards.wisata-cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .cats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .foot {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .stats,
+    .admin-links {
+        grid-template-columns: 1fr;
+    }
+
+    .detail > img {
+        height: 260px;
+    }
+}
+
+.cards > .card {
+    position: relative;
+    padding-bottom: 70px;
+    height: 100%;
+}
+
+.cards > .card .pad > a.btn {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    margin: 0;
+}
+/* Notifikasi reset password */
+
+.reset-success {
+    background: #f0f5f0;
+    border: 1px solid #d4e2d6;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 18px 0 24px;
+    color: #245b49;
+}
+
+.reset-success strong {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.reset-success p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 10px;
+    color: #415b4c;
+}
+
+.reset-success small {
+    display: block;
+    font-size: 12px;
+    color: #65736b;
+}
+/* Reset Password */
+
+.reset-form .password-note {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin: -5px 0 8px;
+}
+
+/* Sembunyikan keterangan jika mencapai 8 karakter */
+
+.reset-form .password-note[hidden],
+.reset-form #password:valid + .password-note {
+    display: none !important;
+}
+
+/* Checkbox tampilkan password */
+
+.reset-form .show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: normal;
+    margin: 5px 0 12px;
+    cursor: pointer;
+}
+
+.reset-form .show-password input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    padding: 0;
+    margin: 0;
+    accent-color: var(--g);
+    flex-shrink: 0;
+}
+
+/* Kembali masuk */
+
+.reset-form .reset-back {
+    margin: 15px 0 0;
+    font-size: 14px;
+}
+
+.reset-form .reset-back a {
+    color: var(--g);
+    text-decoration: none;
+}
+
+.reset-form .reset-back a:hover {
+    text-decoration: underline;
+}

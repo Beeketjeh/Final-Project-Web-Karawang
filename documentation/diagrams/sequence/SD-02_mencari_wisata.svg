@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1535" height="820" viewBox="0 0 1535 820">
+
+  <defs>
+    <marker id="arrow-filled" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="triangle-open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="diamond-open-start" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="13" markerHeight="9" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+    <marker id="diamond-filled-start" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="13" markerHeight="9" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#000000" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+    <marker id="cf-one-start" viewBox="0 0 16 16" refX="0" refY="8" markerWidth="14" markerHeight="14" orient="auto">
+      <line x1="6" y1="2" x2="6" y2="14" stroke="#000000" stroke-width="1.4"/>
+      <line x1="10" y1="2" x2="10" y2="14" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="cf-one" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="14" markerHeight="14" orient="auto">
+      <line x1="6" y1="2" x2="6" y2="14" stroke="#000000" stroke-width="1.4"/>
+      <line x1="10" y1="2" x2="10" y2="14" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="cf-zero-one-start" viewBox="0 0 20 16" refX="0" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <line x1="5" y1="2" x2="5" y2="14" stroke="#000000" stroke-width="1.4"/>
+      <circle cx="12" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-zero-one" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <circle cx="8" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+      <line x1="15" y1="2" x2="15" y2="14" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="cf-many-start" viewBox="0 0 20 16" refX="0" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <path d="M 0 2 L 10 8 L 0 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+      <line x1="13" y1="2" x2="13" y2="14" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-many" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <line x1="7" y1="2" x2="7" y2="14" stroke="#000000" stroke-width="1.3"/>
+      <path d="M 20 2 L 10 8 L 20 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-zero-many-start" viewBox="0 0 22 16" refX="0" refY="8" markerWidth="18" markerHeight="14" orient="auto">
+      <path d="M 0 2 L 11 8 L 0 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+      <circle cx="15.5" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-zero-many" viewBox="0 0 22 16" refX="22" refY="8" markerWidth="18" markerHeight="14" orient="auto">
+      <circle cx="6.5" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+      <path d="M 22 2 L 11 8 L 22 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1535" height="820" fill="#ffffff"/>
+  <g id="layer-containers">
+    <line x1="85.0" y1="135.0" x2="85.0" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <line x1="312.5" y1="122.0" x2="312.5" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <line x1="540.0" y1="122.0" x2="540.0" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <line x1="767.5" y1="122.0" x2="767.5" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <line x1="995.0" y1="122.0" x2="995.0" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <line x1="1222.5" y1="122.0" x2="1222.5" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <line x1="1450.0" y1="122.0" x2="1450.0" y2="790.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="6,5"/>
+    <rect x="935.0" y="375.0" width="195.0" height="65.0" fill="none" stroke="#000000" stroke-width="1.3"/>
+    <polygon points="935.0,375.0 985.0,375.0 985.0,391.0 977.0,397.0 935.0,397.0" fill="#f2f2f2" stroke="#000000" stroke-width="1.3"/>
+    <text x="958.0" y="389.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">loop</text>
+    <rect x="262.5" y="595.0" width="495.0" height="85.0" fill="none" stroke="#000000" stroke-width="1.3"/>
+    <polygon points="262.5,595.0 308.5,595.0 308.5,611.0 300.5,617.0 262.5,617.0" fill="#f2f2f2" stroke="#000000" stroke-width="1.3"/>
+    <text x="283.5" y="609.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">opt</text>
+    <rect x="45.0" y="695.0" width="310.0" height="80.0" fill="none" stroke="#000000" stroke-width="1.3"/>
+    <polygon points="45.0,695.0 91.0,695.0 91.0,711.0 83.0,717.0 45.0,717.0" fill="#f2f2f2" stroke="#000000" stroke-width="1.3"/>
+    <text x="66.0" y="709.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">alt</text>
+    <line x1="45.0" y1="735.0" x2="355.0" y2="735.0" stroke="#000000" stroke-width="1.1" stroke-dasharray="5,4"/>
+  </g>
+  <g id="layer-edges">
+    <line x1="85.0" y1="165.0" x2="312.5" y2="165.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="312.5" y1="195.0" x2="540.0" y2="195.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="540.0" y1="235.0" x2="312.5" y2="235.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="312.5" y1="265.0" x2="767.5" y2="265.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="767.5" y1="290.0" x2="1450.0" y2="290.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="1450.0" y1="325.0" x2="767.5" y2="325.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="767.5" y1="355.0" x2="995.0" y2="355.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <path d="M 995.0 405.0 L 1029.0 405.0 L 1029.0 427.0 L 995.0 427.0" fill="none" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="995.0" y1="450.0" x2="767.5" y2="450.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="767.5" y1="475.0" x2="312.5" y2="475.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="312.5" y1="505.0" x2="1222.5" y2="505.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="1222.5" y1="525.0" x2="1450.0" y2="525.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="1450.0" y1="550.0" x2="1222.5" y2="550.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="1222.5" y1="570.0" x2="312.5" y2="570.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="312.5" y1="635.0" x2="767.5" y2="635.0" stroke="#000000" stroke-width="1.2" marker-end="url(#arrow-filled)"/>
+    <line x1="767.5" y1="665.0" x2="312.5" y2="665.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="312.5" y1="725.0" x2="85.0" y2="725.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+    <line x1="312.5" y1="765.0" x2="85.0" y2="765.0" stroke="#000000" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#arrow-open)"/>
+  </g>
+  <g id="layer-nodes">
+    <circle cx="85.0" cy="80.0" r="7" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <line x1="85.0" y1="87.0" x2="85.0" y2="103.0" stroke="#000000" stroke-width="1.4"/>
+    <line x1="73.0" y1="93.0" x2="97.0" y2="93.0" stroke="#000000" stroke-width="1.4"/>
+    <line x1="85.0" y1="103.0" x2="75.0" y2="116.0" stroke="#000000" stroke-width="1.4"/>
+    <line x1="85.0" y1="103.0" x2="95.0" y2="116.0" stroke="#000000" stroke-width="1.4"/>
+    <rect x="250.0" y="78.0" width="125.0" height="44.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="487.5" y="78.0" width="105.0" height="44.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="712.5" y="78.0" width="110.0" height="44.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="937.5" y="78.0" width="115.0" height="44.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="1167.5" y="78.0" width="110.0" height="44.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="1392.5" y="78.0" width="115.0" height="44.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="307.5" y="155.0" width="10.0" height="605.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <rect x="535.0" y="190.0" width="10.0" height="50.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <rect x="762.5" y="260.0" width="10.0" height="220.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <rect x="1445.0" y="285.0" width="10.0" height="45.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <rect x="990.0" y="350.0" width="10.0" height="105.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <rect x="1217.5" y="500.0" width="10.0" height="75.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    <rect x="1445.0" y="520.0" width="10.0" height="35.0" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+  </g>
+  <g id="layer-labels">
+    <text x="767.5" y="26.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="16" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Sequence Diagram UC-02: Mencari dan Memfilter Wisata</text>
+    <text x="767.5" y="46.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-decoration="none" fill="#000000">Referensi: wisata.php, inc/security.php, classes/Wisata.php, classes/LinearSearch.php, classes/Kategori.php</text>
+    <text x="85.0" y="128.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Guest / User / Admin</text>
+    <text x="312.5" y="96.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">wisata.php</text>
+    <text x="312.5" y="109.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">(Antarmuka)</text>
+    <text x="540.0" y="103.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Security</text>
+    <text x="767.5" y="103.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Wisata</text>
+    <text x="995.0" y="103.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">LinearSearch</text>
+    <text x="1222.5" y="103.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Kategori</text>
+    <text x="1450.0" y="96.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Database</text>
+    <text x="1450.0" y="109.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">(mysqli)</text>
+    <rect x="46.7" y="148.1" width="304.0" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="198.8" y="157.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">1: Kirim kata kunci &amp; filter kategori (wisata.php)</text>
+    <rect x="327.2" y="178.1" width="198.2" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="426.2" y="187.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">2: teks(cari), integer(kategori)</text>
+    <rect x="341.9" y="218.1" width="168.8" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="426.2" y="227.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">3: Input bersih (cari, kid)</text>
+    <rect x="482.1" y="248.1" width="115.8" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="540.0" y="257.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">4: cari(cari, kid)</text>
+    <rect x="989.1" y="273.1" width="239.3" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="1108.8" y="282.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">5: Ambil seluruh data wisata &amp; kategori</text>
+    <rect x="1039.1" y="308.1" width="139.4" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="1108.8" y="317.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">6: Array daftar wisata</text>
+    <rect x="805.7" y="338.1" width="151.1" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="881.2" y="347.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">7: cari(data, cari, kid)</text>
+    <rect x="989.0" y="380.6" width="162.9" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="993.0" y="389.5" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[untuk setiap data wisata]</text>
+    <rect x="1031.0" y="410.1" width="245.2" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="1035.0" y="419.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">8: Cocokkan keyword &amp; hitung pemeriksaan</text>
+    <rect x="823.3" y="433.1" width="115.8" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="881.2" y="442.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">9: Hasil pencarian</text>
+    <rect x="467.4" y="458.1" width="145.2" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="540.0" y="467.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">10: Daftar wisata cocok</text>
+    <rect x="712.5" y="488.1" width="110.0" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="767.5" y="497.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">11: tampilSemua()</text>
+    <rect x="1257.8" y="508.1" width="157.0" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="1336.2" y="517.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">12: Ambil daftar kategori</text>
+    <rect x="1281.3" y="533.1" width="110.0" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="1336.2" y="542.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">13: Data kategori</text>
+    <rect x="706.6" y="553.1" width="121.7" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="767.5" y="562.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">14: Daftar kategori</text>
+    <rect x="312.5" y="600.6" width="233.4" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="316.5" y="609.5" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[filter pencarian atau kategori aktif]</text>
+    <rect x="399.8" y="618.1" width="280.5" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="540.0" y="627.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">15: getJumlahPemeriksaan(), getWaktuEksekusi()</text>
+    <rect x="461.5" y="648.1" width="157.0" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="540.0" y="657.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">16: Metrik pencarian O(n)</text>
+    <rect x="95.0" y="700.6" width="92.3" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="99.0" y="709.5" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[hasil kosong]</text>
+    <rect x="51.0" y="740.1" width="110.0" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="55.0" y="749.0" text-anchor="start" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[hasil ditemukan]</text>
+    <rect x="114.4" y="708.1" width="168.8" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="198.8" y="717.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">17a: Tampilkan pesan kosong</text>
+    <rect x="82.0" y="748.1" width="233.4" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="198.8" y="757.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">17b: Tampilkan kartu hasil &amp; info O(n)</text>
+  </g>
+</svg>

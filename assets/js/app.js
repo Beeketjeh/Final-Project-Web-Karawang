@@ -1,0 +1,2 @@
+// PEMROGRAMAN WEB - JavaScript DOM dan Event Listener: membuka atau menutup menu navigasi.
+const t = document.getElementById('toggle'), m = document.getElementById('menu'); if (t && m) t.addEventListener('click', () => m.classList.toggle('show'));

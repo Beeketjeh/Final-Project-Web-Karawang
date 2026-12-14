@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="900" viewBox="0 0 1020 900">
+
+  <defs>
+    <marker id="arrow-filled" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#000000"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="triangle-open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="diamond-open-start" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="13" markerHeight="9" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#ffffff" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+    <marker id="diamond-filled-start" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="13" markerHeight="9" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#000000" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+    <marker id="cf-one-start" viewBox="0 0 16 16" refX="0" refY="8" markerWidth="14" markerHeight="14" orient="auto">
+      <line x1="6" y1="2" x2="6" y2="14" stroke="#000000" stroke-width="1.4"/>
+      <line x1="10" y1="2" x2="10" y2="14" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="cf-one" viewBox="0 0 16 16" refX="16" refY="8" markerWidth="14" markerHeight="14" orient="auto">
+      <line x1="6" y1="2" x2="6" y2="14" stroke="#000000" stroke-width="1.4"/>
+      <line x1="10" y1="2" x2="10" y2="14" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="cf-zero-one-start" viewBox="0 0 20 16" refX="0" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <line x1="5" y1="2" x2="5" y2="14" stroke="#000000" stroke-width="1.4"/>
+      <circle cx="12" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-zero-one" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <circle cx="8" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+      <line x1="15" y1="2" x2="15" y2="14" stroke="#000000" stroke-width="1.4"/>
+    </marker>
+    <marker id="cf-many-start" viewBox="0 0 20 16" refX="0" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <path d="M 0 2 L 10 8 L 0 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+      <line x1="13" y1="2" x2="13" y2="14" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-many" viewBox="0 0 20 16" refX="20" refY="8" markerWidth="16" markerHeight="14" orient="auto">
+      <line x1="7" y1="2" x2="7" y2="14" stroke="#000000" stroke-width="1.3"/>
+      <path d="M 20 2 L 10 8 L 20 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-zero-many-start" viewBox="0 0 22 16" refX="0" refY="8" markerWidth="18" markerHeight="14" orient="auto">
+      <path d="M 0 2 L 11 8 L 0 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+      <circle cx="15.5" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+    <marker id="cf-zero-many" viewBox="0 0 22 16" refX="22" refY="8" markerWidth="18" markerHeight="14" orient="auto">
+      <circle cx="6.5" cy="8" r="3.5" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+      <path d="M 22 2 L 11 8 L 22 14" fill="none" stroke="#000000" stroke-width="1.3"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1020" height="900" fill="#ffffff"/>
+  <g id="layer-containers">
+    <rect x="30.0" y="65.0" width="170.0" height="805.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="30.0" y="65.0" width="170.0" height="32" fill="#f2f2f2" stroke="#000000" stroke-width="1.4"/>
+    <text x="115.0" y="85.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Admin</text>
+    <rect x="200.0" y="65.0" width="270.0" height="805.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="200.0" y="65.0" width="270.0" height="32" fill="#f2f2f2" stroke="#000000" stroke-width="1.4"/>
+    <text x="335.0" y="85.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Halaman (admin/wisata &amp; form_wisata.php)</text>
+    <rect x="470.0" y="65.0" width="280.0" height="805.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="470.0" y="65.0" width="280.0" height="32" fill="#f2f2f2" stroke="#000000" stroke-width="1.4"/>
+    <text x="610.0" y="85.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Class (Security, Wisata, Kategori)</text>
+    <rect x="750.0" y="65.0" width="240.0" height="805.0" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+    <rect x="750.0" y="65.0" width="240.0" height="32" fill="#f2f2f2" stroke="#000000" stroke-width="1.4"/>
+    <text x="870.0" y="85.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="12" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Database (wisata, kategori)</text>
+  </g>
+  <g id="layer-edges">
+    <path d="M 115.0 131.0 L 115.0 154.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 185.0 175.0 L 235.0 175.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 335.0 197.0 L 335.0 240.0 L 505.0 240.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 715.0 240.0 L 772.5 240.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 870.0 262.0 L 870.0 310.0 L 442.5 310.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 335.0 332.0 L 335.0 385.0 L 133.0 385.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 115.0 403.0 L 115.0 460.0 L 220.0 460.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 335.0 485.0 L 335.0 502.0 L 115.0 502.0 L 115.0 517.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 187.5 540.0 L 222.5 540.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 335.0 564.0 L 335.0 598.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 318.0 615.0 L 270.0 615.0 L 270.0 512.0 L 155.0 512.0 L 155.0 517.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 352.0 615.0 L 490.0 615.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 730.0 615.0 L 772.5 615.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 870.0 639.0 L 870.0 672.0 L 410.0 672.0 L 410.0 773.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 97.0 385.0 L 70.0 385.0 L 70.0 710.0 L 222.5 710.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 447.5 710.0 L 505.0 710.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 715.0 710.0 L 772.5 710.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 870.0 732.0 L 870.0 795.0 L 442.5 795.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+    <path d="M 227.5 795.0 L 128.0 795.0" fill="none" stroke="#000000" stroke-width="1.3" marker-end="url(#arrow-filled)"/>
+  </g>
+  <g id="layer-nodes">
+    <circle cx="115.0" cy="120.0" r="11.0" fill="#000000" stroke="#000000"/>
+    <rect x="45.0" y="154.0" width="140.0" height="42.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="235.0" y="153.0" width="200.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="505.0" y="218.0" width="210.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="772.5" y="218.0" width="195.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="227.5" y="288.0" width="215.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <polygon points="115.0,367.0 133.0,385.0 115.0,403.0 97.0,385.0" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="220.0" y="435.0" width="230.0" height="50.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="42.5" y="517.0" width="145.0" height="46.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="222.5" y="516.0" width="225.0" height="48.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <polygon points="335.0,598.0 352.0,615.0 335.0,632.0 318.0,615.0" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="490.0" y="591.0" width="240.0" height="48.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="772.5" y="591.0" width="195.0" height="48.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="222.5" y="686.0" width="225.0" height="48.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="505.0" y="688.0" width="210.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="772.5" y="688.0" width="195.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <rect x="227.5" y="773.0" width="215.0" height="44.0" rx="12" ry="12" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+    <circle cx="115.0" cy="795.0" r="13.0" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+    <circle cx="115.0" cy="795.0" r="8.5" fill="#000000"/>
+  </g>
+  <g id="layer-labels">
+    <text x="510.0" y="26.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="16" font-weight="bold" font-style="normal" text-decoration="none" fill="#000000">Activity Diagram UC-11: Mengelola Data Wisata</text>
+    <text x="510.0" y="46.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="italic" text-decoration="none" fill="#000000">Referensi: admin/wisata.php, admin/form_wisata.php, classes/Wisata.php, classes/Kategori.php</text>
+    <text x="115.0" y="178.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Buka admin/wisata.php</text>
+    <text x="335.0" y="178.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Panggil wajib_admin()</text>
+    <text x="610.0" y="243.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Wisata::tampilSemua()</text>
+    <text x="870.0" y="236.8" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Query SELECT wisata JOIN</text>
+    <text x="870.0" y="250.2" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">kategori</text>
+    <text x="335.0" y="313.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Tampilkan tabel kelola wisata</text>
+    <text x="335.0" y="456.8" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Buka form_wisata.php, muat</text>
+    <text x="335.0" y="470.2" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Kategori::tampilSemua()</text>
+    <text x="115.0" y="536.8" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Isi form wisata &amp; klik</text>
+    <text x="115.0" y="550.2" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Simpan</text>
+    <text x="335.0" y="536.8" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Validasi CSRF, input &amp;</text>
+    <text x="335.0" y="550.2" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Kategori::tampilById()</text>
+    <text x="610.0" y="611.8" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Wisata::tambah() / Wisata::edit() +</text>
+    <text x="610.0" y="625.2" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">validasi()</text>
+    <text x="870.0" y="618.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">INSERT INTO / UPDATE wisata</text>
+    <text x="335.0" y="713.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Validasi permintaan hapus wisata</text>
+    <text x="610.0" y="713.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Wisata::hapus(id)</text>
+    <text x="870.0" y="713.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Hapus data pada tabel wisata</text>
+    <text x="335.0" y="798.5" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="11" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">Arahkan ke admin/wisata.php</text>
+    <rect x="113.8" y="439.1" width="86.4" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="157.0" y="448.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[Tambah/Edit]</text>
+    <rect x="258.5" y="571.1" width="62.9" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="290.0" y="580.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[invalid]</text>
+    <rect x="361.4" y="594.1" width="51.2" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="387.0" y="603.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[valid]</text>
+    <rect x="124.4" y="689.1" width="51.2" height="19.0" fill="#ffffff" stroke="none"/>
+    <text x="150.0" y="698.0" text-anchor="middle" font-family="Times New Roman, Times, serif" font-size="10.5" font-weight="normal" font-style="normal" text-decoration="none" fill="#000000">[Hapus]</text>
+  </g>
+</svg>
