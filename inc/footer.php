@@ -3,7 +3,7 @@
     <div class="wrap foot">
         <div>
             <b>Explore Karawang.</b>
-            <p>Informasi wisata Kabupaten Karawang.</p>
+            <p>Informasi Wisata Kabupaten Karawang.</p>
         </div>
         <small>© <?= date('Y') ?> Explore Karawang — Final Project</small>
     </div>

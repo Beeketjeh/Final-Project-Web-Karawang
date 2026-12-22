@@ -105,7 +105,9 @@ require 'inc/header.php';
 
         <img
             src="<?= e($w['foto'] ?: 'assets/img/no-image.svg') ?>"
-            alt="<?= e($w['nama_wisata']) ?>">
+            alt="<?= e($w['nama_wisata']) ?>"
+            referrerpolicy="no-referrer"
+            data-fallback="assets/img/no-image.svg">
 
         <div>
 

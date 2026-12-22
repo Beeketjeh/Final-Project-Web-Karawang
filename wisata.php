@@ -119,7 +119,9 @@ require __DIR__ . '/inc/header.php';
                         <img
                             src="<?= e($w['foto'] ?: 'assets/img/no-image.svg') ?>"
                             alt="<?= e($w['nama_wisata']) ?>"
-                            loading="lazy">
+                            loading="lazy"
+                            referrerpolicy="no-referrer"
+                            data-fallback="assets/img/no-image.svg">
 
                     </a>
 

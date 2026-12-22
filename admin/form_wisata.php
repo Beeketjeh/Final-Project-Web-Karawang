@@ -61,6 +61,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 
     // Mengambil data dari form
+    $fotoLama = $item['foto'] ?? '';
+
     $nama = Security::teks(
         $_POST['nama_wisata'] ?? ''
     );
@@ -95,6 +97,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'deskripsi' => $desk
     ];
 
+    $adaUploadFoto = isset($_FILES['foto_file'])
+        && is_array($_FILES['foto_file'])
+        && (int)($_FILES['foto_file']['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_NO_FILE;
+
+    $fotoBaruPath = null;
+
     // Validasi data
     if ($nama === '') {
 
@@ -120,7 +128,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         $err = 'Jam operasional maksimal 100 karakter.';
 
-    } elseif (mb_strlen($foto) > 255) {
+    } elseif (!$adaUploadFoto && mb_strlen($foto) > 255) {
 
         $err = 'Alamat foto maksimal 255 karakter.';
 
@@ -130,54 +138,166 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     } else {
 
-        try {
+        // Proses upload foto jika file dipilih
+        if ($adaUploadFoto) {
 
-            if ($id > 0) {
+            $file = $_FILES['foto_file'];
+            $errorUpload = (int)($file['error'] ?? UPLOAD_ERR_NO_FILE);
+            $maxSize = 2 * 1024 * 1024; // 2 MB
 
-                // Proses update wisata
-                $berhasil = $wisata->edit(
-                    $id,
-                    $kid,
-                    $nama,
-                    $alamat,
-                    $jam,
-                    $foto,
-                    $desk
-                );
+            $allowedMime = [
+                'image/jpeg' => 'jpg',
+                'image/png' => 'png',
+                'image/webp' => 'webp',
+                'image/gif' => 'gif'
+            ];
 
-            } else {
+            if (
+                $errorUpload === UPLOAD_ERR_INI_SIZE
+                || $errorUpload === UPLOAD_ERR_FORM_SIZE
+            ) {
 
-                // Proses tambah wisata
-                $berhasil = $wisata->tambah(
-                    $kid,
-                    $nama,
-                    $alamat,
-                    $jam,
-                    $foto,
-                    $desk
-                );
-            }
+                $err = 'Ukuran foto maksimal 2 MB.';
 
-            if ($berhasil) {
+            } elseif (
+                $errorUpload !== UPLOAD_ERR_OK
+                || !isset($file['tmp_name'])
+                || !is_uploaded_file($file['tmp_name'])
+            ) {
 
-                $_SESSION['sukses_wisata'] =
-                    $id > 0
-                    ? 'Data wisata berhasil diperbarui.'
-                    : 'Data wisata berhasil ditambahkan.';
+                $err = 'Upload foto gagal. Silakan coba kembali.';
 
-                header('Location: wisata.php');
-                exit;
+            } elseif ((int)($file['size'] ?? 0) <= 0 || (int)$file['size'] > $maxSize) {
+
+                $err = 'Ukuran foto harus lebih dari 0 dan maksimal 2 MB.';
 
             } else {
 
-                $err = 'Data wisata gagal disimpan.';
+                $infoGambar = @getimagesize($file['tmp_name']);
+                $mime = '';
+
+                if (function_exists('finfo_open')) {
+                    $finfo = finfo_open(FILEINFO_MIME_TYPE);
+                    if ($finfo !== false) {
+                        $mime = (string)finfo_file($finfo, $file['tmp_name']);
+                        finfo_close($finfo);
+                    }
+                } elseif (is_array($infoGambar) && isset($infoGambar['mime'])) {
+                    $mime = (string)$infoGambar['mime'];
+                }
+
+                if ($infoGambar === false || !isset($allowedMime[$mime])) {
+
+                    $err = 'Format foto harus JPG, PNG, WebP, atau GIF.';
+
+                } else {
+
+                    $uploadDir = __DIR__ . '/../assets/img/wisata';
+
+                    if (!is_dir($uploadDir) && !mkdir($uploadDir, 0755, true) && !is_dir($uploadDir)) {
+
+                        $err = 'Folder upload foto tidak dapat dibuat.';
+
+                    } else {
+
+                        $namaFile = 'wisata_' . bin2hex(random_bytes(8)) . '.' . $allowedMime[$mime];
+                        $targetPath = $uploadDir . '/' . $namaFile;
+
+                        if (!move_uploaded_file($file['tmp_name'], $targetPath)) {
+
+                            $err = 'Gagal menyimpan file foto ke server.';
+
+                        } else {
+
+                            $fotoBaruPath = $targetPath;
+                            $foto = 'assets/img/wisata/' . $namaFile;
+                            $item['foto'] = $foto;
+                        }
+                    }
+                }
             }
+        }
 
-        } catch (mysqli_sql_exception $ex) {
+        if ($err === '') {
 
-            error_log($ex->getMessage());
+            try {
 
-            $err = 'Terjadi kesalahan saat menyimpan data.';
+                if ($id > 0) {
+
+                    // Proses update wisata
+                    $berhasil = $wisata->edit(
+                        $id,
+                        $kid,
+                        $nama,
+                        $alamat,
+                        $jam,
+                        $foto,
+                        $desk
+                    );
+
+                } else {
+
+                    // Proses tambah wisata
+                    $berhasil = $wisata->tambah(
+                        $kid,
+                        $nama,
+                        $alamat,
+                        $jam,
+                        $foto,
+                        $desk
+                    );
+                }
+
+                if ($berhasil) {
+
+                    // Hapus file foto lama jika diganti dengan upload baru
+                    if (
+                        $id > 0
+                        && $fotoBaruPath !== null
+                        && $fotoLama !== ''
+                        && $fotoLama !== $foto
+                        && preg_match('~^assets/img/wisata/[a-zA-Z0-9_-]+\.(jpg|jpeg|png|webp|gif)$~iD', $fotoLama)
+                    ) {
+                        $baseDir = realpath(__DIR__ . '/../assets/img/wisata');
+                        $oldReal = realpath(__DIR__ . '/../' . $fotoLama);
+
+                        if (
+                            $baseDir !== false
+                            && $oldReal !== false
+                            && str_starts_with($oldReal, $baseDir . DIRECTORY_SEPARATOR)
+                            && is_file($oldReal)
+                        ) {
+                            @unlink($oldReal);
+                        }
+                    }
+
+                    $_SESSION['sukses_wisata'] =
+                        $id > 0
+                        ? 'Data wisata berhasil diperbarui.'
+                        : 'Data wisata berhasil ditambahkan.';
+
+                    header('Location: wisata.php');
+                    exit;
+
+                } else {
+
+                    if ($fotoBaruPath !== null && is_file($fotoBaruPath)) {
+                        @unlink($fotoBaruPath);
+                    }
+
+                    $err = 'Data wisata gagal disimpan.';
+                }
+
+            } catch (mysqli_sql_exception $ex) {
+
+                if ($fotoBaruPath !== null && is_file($fotoBaruPath)) {
+                    @unlink($fotoBaruPath);
+                }
+
+                error_log($ex->getMessage());
+
+                $err = 'Terjadi kesalahan saat menyimpan data.';
+            }
         }
     }
 }
@@ -210,7 +330,7 @@ require __DIR__ . '/../inc/header.php';
 
     <?php endif; ?>
 
-    <form class="form" method="post">
+    <form class="form" method="post" enctype="multipart/form-data">
 
         <input
             type="hidden"
@@ -266,14 +386,66 @@ require __DIR__ . '/../inc/header.php';
             placeholder="Contoh: 08.00 - 17.00"
             maxlength="100">
 
-        <label>Foto wisata</label>
+        <label for="foto_file">Upload foto wisata</label>
+
+        <input
+            type="file"
+            id="foto_file"
+            name="foto_file"
+            accept="image/jpeg,image/png,image/webp,image/gif">
+
+        <small class="muted">
+            Disarankan upload foto langsung agar tidak hilang (maks. 2 MB; JPG, PNG, WebP, GIF).
+        </small>
+
+        <?php
+        $previewSrc = '';
+        $fotoSaatIni = (string)($item['foto'] ?? '');
+
+        if ($fotoSaatIni !== '') {
+            if (
+                filter_var($fotoSaatIni, FILTER_VALIDATE_URL)
+                && in_array(strtolower((string)parse_url($fotoSaatIni, PHP_URL_SCHEME)), ['http', 'https'], true)
+            ) {
+                $previewSrc = $fotoSaatIni;
+            } elseif (
+                preg_match('~^assets/img/[a-zA-Z0-9_./ -]+\.(jpg|jpeg|png|webp|gif|svg)$~iD', $fotoSaatIni)
+                && !str_contains($fotoSaatIni, '..')
+            ) {
+                $previewSrc = '../' . $fotoSaatIni;
+            }
+        }
+        ?>
+
+        <?php if ($previewSrc !== ''): ?>
+
+            <div style="margin:8px 0 12px;">
+                <small class="muted" style="display:block; margin-bottom:6px;">
+                    Foto saat ini:
+                </small>
+                <img
+                    src="<?= e($previewSrc) ?>"
+                    alt="<?= e($item['nama_wisata']) ?>"
+                    referrerpolicy="no-referrer"
+                    data-fallback="../assets/img/no-image.svg"
+                    style="max-width:260px; width:100%; border-radius:10px; display:block;">
+            </div>
+
+        <?php endif; ?>
+
+        <label for="foto">Atau URL / path foto</label>
 
         <input
             type="text"
+            id="foto"
             name="foto"
             value="<?= e($item['foto']) ?>"
-            placeholder="URL foto atau assets/img/foto.jpg"
+            placeholder="URL foto atau assets/img/wisata/foto.jpg"
             maxlength="255">
+
+        <small class="muted">
+            Jika Anda mengunggah file di atas, kolom ini akan terisi otomatis.
+        </small>
 
         <label>Deskripsi</label>
 
