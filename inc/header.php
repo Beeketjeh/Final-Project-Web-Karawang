@@ -22,11 +22,18 @@ $tokenLogout = login()
         content="width=device-width, initial-scale=1">
 
     <title>
-        <?= e($title) ?> | 
+        <?= e($title) ?> | Explore Karawang
     </title>
 
-    <link rel="stylesheet" href="/explore_karawang_new/explore_karawang/explore_karawang/assets/css/style.css"> 
+    <?php
+    $projectRoot = realpath(__DIR__ . '/..');
+    $documentRoot = realpath($_SERVER['DOCUMENT_ROOT']);
 
+    $baseUrl = str_replace('\\', '/', substr($projectRoot, strlen($documentRoot)));
+    $baseUrl = rtrim($baseUrl, '/');
+    ?>
+
+    <link rel="stylesheet" href="<?= $baseUrl ?>/assets/css/style.css">
 </head>
 
 <body>
