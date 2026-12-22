@@ -1,5 +1,5 @@
 <?php
 
 return [
-    'base_url' => 'http://localhost/explore_karawang_new/explore_karawang/explore_karawang/'
+    'base_url' => 'https://explorekarawang.hostara.my.id/'
 ];
