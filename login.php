@@ -63,7 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-$title = 'Masuk';
+$title = 'Login';
 $prefix = '';
 
 require 'inc/header.php';
@@ -83,7 +83,7 @@ require 'inc/header.php';
             SELAMAT DATANG
         </p>
 
-        <h1>Masuk akun</h1>
+        <h1>Login</h1>
 
         <?php if (!empty($_SESSION['reset_success'])): ?>
 
@@ -143,7 +143,7 @@ require 'inc/header.php';
             required>
 
         <button class="btn" type="submit">
-            Masuk
+            Login
         </button>
         <p style="text-align: right;">
             <a href="forgot_password.php">

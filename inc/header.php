@@ -2,7 +2,7 @@
 
 require_once __DIR__ . '/functions.php';
 
-$title = $title ?? 'Explore Karawang';
+$title = $title ?? '';
 $prefix = $prefix ?? '';
 
 $tokenLogout = login()
@@ -22,7 +22,7 @@ $tokenLogout = login()
         content="width=device-width, initial-scale=1">
 
     <title>
-        <?= e($title) ?> | Explore Karawang
+        <?= e($title) ?> | 
     </title>
 
     <link rel="stylesheet" href="/explore_karawang_new/explore_karawang/explore_karawang/assets/css/style.css"> 
@@ -93,7 +93,7 @@ $tokenLogout = login()
                             class="btn small"
                             type="submit">
 
-                            Keluar
+                            Logout
 
                         </button>
 
@@ -102,7 +102,7 @@ $tokenLogout = login()
                 <?php else: ?>
 
                     <a href="<?= e($prefix) ?>login.php">
-                        Masuk
+                        Login
                     </a>
 
                     <a class="btn small"

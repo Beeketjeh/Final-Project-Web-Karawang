@@ -40,7 +40,7 @@ require __DIR__ . '/inc/header.php';
 
 <section class="wrap section">
 
-    <p class="eyebrow">EXPLORE KARAWANG</p>
+    <p class="eyebrow"></p>
 
     <h1>Jelajahi Wisata Karawang</h1>
 

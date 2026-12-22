@@ -189,7 +189,7 @@ require 'inc/header.php';
 
         <p class="reset-back">
             <a href="login.php">
-                Kembali Masuk
+                Login
             </a>
         </p>
 

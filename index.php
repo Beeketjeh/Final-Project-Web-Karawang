@@ -183,7 +183,7 @@ require __DIR__ . '/inc/header.php';
 
                         </p>
 
-                        <!-- Tom`ol Lihat Detail -->
+                        <!-- Tombol Lihat Detail -->
 
                         <a class="btn small wisata-detail"
                            href="detail.php?id=<?= (int)$w['id_wisata'] ?>">

@@ -139,7 +139,7 @@ require 'inc/header.php';
 
         <p>
             Sudah punya akun?
-            <a href="login.php">Masuk</a>
+            <a href="login.php">Login</a>
         </p>
 
     </form>
