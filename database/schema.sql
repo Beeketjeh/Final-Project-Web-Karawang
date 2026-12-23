@@ -202,7 +202,7 @@ INSERT INTO `users` (`id_user`, `nama`, `email`, `password`, `role`, `created_at
 (3, 'bbb', 'bbb@gmail.com', '$2y$10$.SL2j7xrwnMdWWPameEBLe0e/m09nnvqbzS2Duq4EySOTZhKMY4dq', 'pengguna', '2026-11-21 08:50:22'),
 (4, 'bbb', 'aaaa@gmail.com', '$2y$10$bznoetgpZ0xLWod/jfUcx.OpDQ8yzyK/GfeGUJs9IyKMGsrzH/5Mq', 'pengguna', '2026-11-26 07:04:06'),
 (5, 'uye', 'abc@gmail.com', '$2y$10$f21MBjkbktCZ4lgdC.DHx.Vp/11ITxMsJh9gNKFeazLoGtsjWDnya', 'pengguna', '2026-12-07 05:41:10'),
-(6, 'uss', 'qqq@gmail.com', '$2y$10$iTYADkUY8p52P.06Y8txH.lphU7ijfv1scI42cZHFmGs7W8A8154i', 'pengguna', '2026-12-07 06:55:09')
+(6, 'uss', 'qqq@gmail.com', '$2y$10$iTYADkUY8p52P.06Y8txH.lphU7ijfv1scI42cZHFmGs7W8A8154i', 'pengguna', '2026-12-07 06:55:09'),
 (7, 'Admin', 'admin@gmail.com', '$2y$12$hCfalxcsF8QCQWktkHK0XOsZxmWlmuN1E4T3gpv44pHFw9LDv5uV2', 'admin', CURRENT_TIMESTAMP),
 (8, 'User', 'user@gmail.com', '$2y$12$geHSMBH5N2ha.V3suhuC/uxes/ZZ46svVdbhAnJFIphVSyZwtCL6S', 'pengguna', CURRENT_TIMESTAMP);
 
