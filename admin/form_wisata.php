@@ -29,6 +29,7 @@ $item = [
     'nama_wisata' => '',
     'id_kategori' => 0,
     'alamat' => '',
+    'link_maps' => '',
     'jam_operasional' => '',
     'foto' => '',
     'deskripsi' => ''
@@ -75,6 +76,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $_POST['alamat'] ?? ''
     );
 
+    $linkMaps = Security::teks(
+        $_POST['link_maps'] ?? '');
+
     $jam = Security::teks(
         $_POST['jam_operasional'] ?? ''
     );
@@ -92,6 +96,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         'nama_wisata' => $nama,
         'id_kategori' => $kid,
         'alamat' => $alamat,
+        'link_maps' => $linkMaps,
         'jam_operasional' => $jam,
         'foto' => $foto,
         'deskripsi' => $desk
@@ -232,7 +237,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         $alamat,
                         $jam,
                         $foto,
-                        $desk
+                        $desk,
+                        $linkMaps
                     );
 
                 } else {
@@ -244,7 +250,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         $alamat,
                         $jam,
                         $foto,
-                        $desk
+                        $desk,
+                        $linkMaps
                     );
                 }
 
@@ -376,6 +383,14 @@ require __DIR__ . '/../inc/header.php';
             name="alamat"
             rows="3"
             required><?= e($item['alamat']) ?></textarea>
+            
+        <label>Link Google Maps</label>
+
+        <input
+            type="url"
+            name="link_maps"
+            value="<?= e($item['link_maps'] ?? '') ?>"
+            placeholder="Masukkan link Google Maps">
 
         <label>Jam operasional</label>
 

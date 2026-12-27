@@ -21,7 +21,7 @@ class Wisata
     // Validasi data wisata
     // PEMROGRAMAN WEB - Validasi server-side: memeriksa data masukan.
     private function validasi(
-        $kid, $nama, $alamat, $jam, $foto, $desk
+    $kid, $nama, $alamat, $jam, $foto, $desk, $linkMaps
     ): bool
     {
         if (
@@ -37,7 +37,14 @@ class Wisata
         ) {
             return false;
         }
-
+        // Validasi link Google Maps
+        if ($linkMaps !== '' && (
+            strlen($linkMaps) > 65535 ||
+            !filter_var($linkMaps, FILTER_VALIDATE_URL) ||
+            !in_array(parse_url($linkMaps, PHP_URL_SCHEME), ['http', 'https'], true)
+        )) {
+        return false;
+        }
         // Validasi alamat foto
         if ($foto !== '') {
 
@@ -99,56 +106,58 @@ class Wisata
         return $stmt->get_result()->fetch_assoc();
     }
 
-    // Menambahkan wisata
-    // BASIS DATA - Create: menambahkan data menggunakan INSERT.
-    public function tambah(
-        $kid, $nama, $alamat, $jam, $foto, $desk
-    )
+        // Menambahkan wisata
+        // BASIS DATA - Create: menambahkan data menggunakan INSERT.
+        public function tambah(
+            $kid, $nama, $alamat, $jam, $foto, $desk, $linkMaps
+        )
     {
         if (!$this->validasi(
-            $kid, $nama, $alamat, $jam, $foto, $desk
-        )) {
-            return false;
-        }
-
-        $sql = "INSERT INTO wisata
-                (
-                    id_kategori,
-                    nama_wisata,
-                    alamat,
-                    jam_operasional,
-                    foto,
-                    deskripsi
-                )
-                VALUES (?, ?, ?, ?, ?, ?)";
-
-        // BASIS DATA - Prepared Statement: menyiapkan query berparameter.
-        $stmt = $this->conn->prepare($sql);
-
-        $stmt->bind_param(
-            "isssss",
-            $kid,
-            $nama,
-            $alamat,
-            $jam,
-            $foto,
-            $desk
-        );
-
-        return $stmt->execute();
+            $kid, $nama, $alamat, $jam, $foto, $desk, $linkMaps
+    )) {
+        return false;
     }
+
+    $sql = "INSERT INTO wisata
+            (
+                id_kategori,
+                nama_wisata,
+                alamat,
+                jam_operasional,
+                foto,
+                deskripsi,
+                link_maps
+            )
+            VALUES (?, ?, ?, ?, ?, ?, ?)";
+
+    // BASIS DATA - Prepared Statement
+    $stmt = $this->conn->prepare($sql);
+
+    $stmt->bind_param(
+        "issssss",
+        $kid,
+        $nama,
+        $alamat,
+        $jam,
+        $foto,
+        $desk,
+        $linkMaps
+    );
+
+    return $stmt->execute();
+}
 
     // Mengedit wisata
     // BASIS DATA - Update: memperbarui data menggunakan UPDATE.
     public function edit(
-        $id, $kid, $nama, $alamat, $jam, $foto, $desk
+        $id, $kid, $nama, $alamat, $jam, $foto, $desk, $linkMaps
     )
     {
         if (
             $id <= 0 ||
             !$this->tampilById($id) ||
             !$this->validasi(
-                $kid, $nama, $alamat, $jam, $foto, $desk
+                $kid, $nama, $alamat, $jam, $foto, $desk, $linkMaps
             )
         ) {
             return false;
@@ -160,20 +169,22 @@ class Wisata
                     alamat = ?,
                     jam_operasional = ?,
                     foto = ?,
-                    deskripsi = ?
+                    deskripsi = ?,
+                    link_maps = ?
                 WHERE id_wisata = ?";
 
         // BASIS DATA - Prepared Statement: menyiapkan query berparameter.
         $stmt = $this->conn->prepare($sql);
 
         $stmt->bind_param(
-            "isssssi",
+            "issssssi",
             $kid,
             $nama,
             $alamat,
             $jam,
             $foto,
             $desk,
+            $linkMaps,      
             $id
         );
 
@@ -191,7 +202,7 @@ class Wisata
         // BASIS DATA - Prepared Statement: menyiapkan query berparameter.
         $stmt = $this->conn->prepare(
             "DELETE FROM wisata
-             WHERE id_wisata = ?"
+            WHERE id_wisata = ?"
         );
 
         $stmt->bind_param("i", $id);
