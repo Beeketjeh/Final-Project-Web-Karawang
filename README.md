@@ -22,3 +22,10 @@ Fitur reset password menggunakan PHPMailer melalui SMTP.
 Konfigurasi SMTP disimpan secara terpisah dan tidak disertakan dalam repository untuk menjaga keamanan kredensial email.
 
 Pengujian fitur reset password memerlukan konfigurasi SMTP yang aktif.
+
+## Catatan Pengujian Reset Password
+
+Pengujian fitur reset password disarankan melalui website hosting karena konfigurasi base_url mengarah ke alamat hosting.
+
+Pengujian melalui localhost memerlukan penyesuaian base_url pada file config/app.php dan konfigurasi SMTP secara lokal.
+
