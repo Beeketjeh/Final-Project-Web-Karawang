@@ -33,15 +33,6 @@ CREATE TABLE `favorit` (
   `id_wisata` int NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
---
--- Dumping data for table `favorit`
---
-
--- BASIS DATA - DML (Create): memasukkan data awal.
-INSERT INTO `favorit` (`id_user`, `id_wisata`) VALUES
-(6, 21),
-(1, 29);
-
 -- --------------------------------------------------------
 
 --
@@ -117,38 +108,6 @@ CREATE TABLE `password_resets` (
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
---
--- Dumping data for table `password_resets`
---
-
--- BASIS DATA - DML (Create): memasukkan data awal.
-INSERT INTO `password_resets` (`id_reset`, `id_user`, `token_hash`, `expires_at`, `used_at`, `created_at`) VALUES
-(1, 1, 'f8807fc2e82f14b371eaa45cb79f3c34ec8fd618f9bf0316c32ecb07ad418bde', '2026-12-09 15:43:12', '2026-12-09 17:11:45', '2026-12-09 08:13:12'),
-(2, 1, '502ef21a0e29073ad1b1b765d1833b7ae18fe5151fec277d3b7be59b02e9c1eb', '2026-12-09 15:45:15', '2026-12-09 17:11:45', '2026-12-09 08:15:15'),
-(3, 1, '3fd5fda655a32ffea65e41dc9871a697dbbef534ef1d5a681ae8ea193a40645d', '2026-12-09 15:47:42', '2026-12-09 17:11:45', '2026-12-09 08:17:42'),
-(4, 1, '93b824ff5d876204cef2440f9a54d1c838f0686128343a4afc85de33b4aa793b', '2026-12-09 15:48:51', '2026-12-09 17:11:45', '2026-12-09 08:18:51'),
-(5, 1, '5ce86d2bab333d09ea112bdaa56ebd3930fb1632afc21739e8de44ac691cd2d3', '2026-12-09 16:15:35', '2026-12-09 17:11:45', '2026-12-09 08:45:35'),
-(6, 1, '7a68d82a1949bf428acbe85329fd04c55d71152f22d9779e1b75e498f32f8693', '2026-12-09 16:17:00', '2026-12-09 17:11:45', '2026-12-09 08:47:00'),
-(7, 1, '29aa97cb4bb3c3a65f91c5ac902605f76f2fe1b16e31987d8979a91de3e632f5', '2026-12-09 16:21:58', '2026-12-09 17:11:45', '2026-12-09 08:51:58'),
-(8, 1, '69e49d48214f39620cde9b4ab4699a3e8a83faaf8be1506c22bc339e8443c0fb', '2026-12-09 16:26:21', '2026-12-09 17:11:45', '2026-12-09 08:56:21'),
-(9, 1, '5c991042dc9521087a84335f9ce07d1206de8e376a9b4b7e09bea61dd0103711', '2026-12-09 16:30:44', '2026-12-09 17:11:45', '2026-12-09 09:00:44'),
-(10, 1, '09d3f773bba31dd3bb1d5cd2931f65cf8979c70ce9ed992c49b083b3266261e5', '2026-12-09 16:31:49', '2026-12-09 17:11:45', '2026-12-09 09:01:49'),
-(11, 1, 'bdfb185b1f8c586d93e9ff701ca65d5489dbaa0b081b39b93c2aeeab8c233886', '2026-12-09 16:41:39', '2026-12-09 17:11:45', '2026-12-09 09:11:39'),
-(12, 1, '418591fbc27fe2a025293d33d1da6ede98b8422536dc428327b5786da62eddaf', '2026-12-09 16:46:07', '2026-12-09 17:11:45', '2026-12-09 09:16:07'),
-(13, 1, '40988aff3f44cce8f932fb14e236f51067e7a8e89456e309df0b874a62137cbf', '2026-12-09 16:47:56', '2026-12-09 17:11:45', '2026-12-09 09:17:56'),
-(14, 1, '1327c6cbf451bd3c8862f7cfc4544b9a693b1e3d9505bc49f28d271d5dd3800f', '2026-12-09 16:48:58', '2026-12-09 17:11:45', '2026-12-09 09:18:58'),
-(15, 1, 'cab98b1a479e5e23a65d2a96121228ada225aebc3f46a8b8b380f1b75349d9cb', '2026-12-09 16:51:06', '2026-12-09 17:11:45', '2026-12-09 09:21:06'),
-(16, 1, '30f767127cfd8480e344c474da290f8dd162de406f9655d71d20f55520ef7ce5', '2026-12-09 16:59:26', '2026-12-09 17:11:45', '2026-12-09 09:29:26'),
-(17, 1, '2cb906c6918e58c7276dc468a78e7feffae594f0479bd27a1420c2ce9ec34196', '2026-12-09 17:01:01', '2026-12-09 17:11:45', '2026-12-09 09:31:01'),
-(18, 1, 'd49615eae3116b304a5b6fd8d5f5ed02cdf2092f993fe6ab32e4bf74db3a4409', '2026-12-09 17:02:09', '2026-12-09 17:11:45', '2026-12-09 09:32:09'),
-(19, 1, 'cd7c430823630950523cf4cee75940452013401ae662892fadb3d32a9f66fe2f', '2026-12-09 17:04:21', '2026-12-09 17:11:45', '2026-12-09 09:34:21'),
-(20, 1, '32f438c1d73f54c6543576f9fca3d96c793eb18092eebe6e2dcba1784ac5f8a0', '2026-12-09 17:08:34', '2026-12-09 17:11:45', '2026-12-09 09:38:34'),
-(21, 1, 'a6a86555fce16b5221079e0b0a10183a98e80cb020649f12c54c3d6ce0fbd15f', '2026-12-09 17:09:45', '2026-12-09 17:11:45', '2026-12-09 09:39:45'),
-(22, 1, 'dca37789efef4f645d9bbe1854cd49bad1b89f6666a02668a2e5539fc5d7fe8b', '2026-12-09 17:16:19', '2026-12-09 17:11:45', '2026-12-09 09:46:19'),
-(23, 1, '0a352cccc8071a854450ff52a05cf0e85f679f473e2e150e6ddeebdd84a56922', '2026-12-09 17:18:28', '2026-12-09 17:11:45', '2026-12-09 09:48:28'),
-(24, 1, 'e907e555ae75a314c68bd9819a7375d35536ae4b8da4e3747d54b7e62bffeaa0', '2026-12-09 17:42:15', '2026-12-09 17:12:43', '2026-12-09 10:12:15'),
-(25, 1, '4145bfa3911ba273c7968f3ee00b9283f8daf0fa09ba5039781b05b8720d1977', '2026-12-09 17:59:11', '2026-12-09 17:29:37', '2026-12-09 10:29:11');
-
 -- --------------------------------------------------------
 
 --
@@ -164,16 +123,6 @@ CREATE TABLE `ulasan` (
   `komentar` text NOT NULL,
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
-
---
--- Dumping data for table `ulasan`
---
-
--- BASIS DATA - DML (Create): memasukkan data awal.
-INSERT INTO `ulasan` (`id_ulasan`, `id_user`, `id_wisata`, `rating`, `komentar`, `created_at`) VALUES
-(18, 5, 12, 5, 'yyy', '2026-12-07 07:18:43'),
-(19, 5, 28, 3, 'ttt', '2026-12-07 07:31:47'),
-(20, 2, 4, 4, 'bb', '2026-12-07 07:49:59');
 
 -- --------------------------------------------------------
 
@@ -197,12 +146,6 @@ CREATE TABLE `users` (
 
 -- BASIS DATA - DML (Create): memasukkan data awal.
 INSERT INTO `users` (`id_user`, `nama`, `email`, `password`, `role`, `created_at`) VALUES
-(1, 'arbie santiko', 'arbiesantiko05@gmail.com', '$2y$10$9v1y5C0q4..P/mwyzIbWRujO/PPijvC4HNX5rCbkARXtzR4aUlb9a', 'admin', '2026-11-21 07:08:18'),
-(2, 'aiueo', 'aiueo@gmail.com', '$2y$10$OuV.IyLMXWqaNSvyz6NSW.rq1t9eqm6Z3yASK5FVAYMJY8JjpBYWC', 'pengguna', '2026-11-21 07:27:03'),
-(3, 'bbb', 'bbb@gmail.com', '$2y$10$.SL2j7xrwnMdWWPameEBLe0e/m09nnvqbzS2Duq4EySOTZhKMY4dq', 'pengguna', '2026-11-21 08:50:22'),
-(4, 'bbb', 'aaaa@gmail.com', '$2y$10$bznoetgpZ0xLWod/jfUcx.OpDQ8yzyK/GfeGUJs9IyKMGsrzH/5Mq', 'pengguna', '2026-11-26 07:04:06'),
-(5, 'uye', 'abc@gmail.com', '$2y$10$f21MBjkbktCZ4lgdC.DHx.Vp/11ITxMsJh9gNKFeazLoGtsjWDnya', 'pengguna', '2026-12-07 05:41:10'),
-(6, 'uss', 'qqq@gmail.com', '$2y$10$iTYADkUY8p52P.06Y8txH.lphU7ijfv1scI42cZHFmGs7W8A8154i', 'pengguna', '2026-12-07 06:55:09'),
 (7, 'Admin', 'admin@gmail.com', '$2y$12$hCfalxcsF8QCQWktkHK0XOsZxmWlmuN1E4T3gpv44pHFw9LDv5uV2', 'admin', CURRENT_TIMESTAMP),
 (8, 'User', 'user@gmail.com', '$2y$12$geHSMBH5N2ha.V3suhuC/uxes/ZZ46svVdbhAnJFIphVSyZwtCL6S', 'pengguna', CURRENT_TIMESTAMP);
 
@@ -370,7 +313,7 @@ ALTER TABLE `ulasan`
 --
 -- BASIS DATA - DDL: mengatur struktur, indeks atau constraint tabel.
 ALTER TABLE `users`
-  MODIFY `id_user` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `id_user` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT for table `wisata`
