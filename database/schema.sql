@@ -140,10 +140,6 @@ CREATE TABLE `users` (
   `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
---
--- Dumping data for table `users`
---
-
 -- BASIS DATA - DML (Create): memasukkan data awal.
 INSERT INTO `users` (`id_user`, `nama`, `email`, `password`, `role`, `created_at`) VALUES
 (7, 'Admin', 'admin@gmail.com', '$2y$12$hCfalxcsF8QCQWktkHK0XOsZxmWlmuN1E4T3gpv44pHFw9LDv5uV2', 'admin', CURRENT_TIMESTAMP),
